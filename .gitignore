@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets / local config
+.env
+.env.*
+
+# Model weights (large; downloaded automatically on first run)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+weights/
+
+# Generated results
+output/
+
+# Hugging Face / torch caches
+.cache/
+huggingface/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

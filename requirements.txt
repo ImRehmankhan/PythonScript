@@ -1,0 +1,12 @@
+torch
+torchvision
+transformers>=4.45
+ultralytics
+opencv-python
+numpy
+Pillow
+fastapi
+uvicorn[standard]
+python-multipart
+ftfy
+clip @ git+https://github.com/ultralytics/CLIP.git
